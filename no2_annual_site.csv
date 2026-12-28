@@ -1,0 +1,531 @@
+site_code,year,no2,days,site_name,site_type,zone
+BG1,2016,21.48483870967742,310,Barking and Dagenham - Rush Green,Suburban,Outer
+BG1,2017,23.557541899441343,358,Barking and Dagenham - Rush Green,Suburban,Outer
+BG1,2020,16.58342541436464,362,Barking and Dagenham - Rush Green,Suburban,Outer
+BG1,2021,16.576219512195124,328,Barking and Dagenham - Rush Green,Suburban,Outer
+BG1,2022,16.750445103857565,337,Barking and Dagenham - Rush Green,Suburban,Outer
+BG1,2023,16.44748427672956,318,Barking and Dagenham - Rush Green,Suburban,Outer
+BG2,2016,32.11210374639769,347,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2017,28.45865102639296,341,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2018,25.434939759036144,332,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2019,23.382484076433123,314,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2020,20.189779005524862,362,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2021,20.405555555555555,342,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2022,20.590958904109588,365,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2023,18.436543909348444,353,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BG2,2024,18.188372093023254,301,Barking and Dagenham - Scrattons Farm,Suburban,Outer
+BL0,2016,41.73971833802817,355,Camden - Bloomsbury,Urban Background,Central
+BL0,2017,37.75754189944134,358,Camden - Bloomsbury,Urban Background,Central
+BL0,2018,36.364525139664806,358,Camden - Bloomsbury,Urban Background,Central
+BL0,2019,31.51938202247191,356,Camden - Bloomsbury,Urban Background,Central
+BL0,2020,28.28530465949821,279,Camden - Bloomsbury,Urban Background,Central
+BL0,2021,26.55252808988764,356,Camden - Bloomsbury,Urban Background,Central
+BL0,2022,25.771428571428572,315,Camden - Bloomsbury,Urban Background,Central
+BL0,2025,18.615,280,Camden - Bloomsbury,Urban Background,Central
+BQ7,2016,23.547197640117993,339,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2017,21.063585434173667,357,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2018,21.25718232044199,362,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2019,20.824791086350977,359,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2020,17.151092896174863,366,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2021,17.074520547945205,365,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2022,16.111044776119403,335,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2023,13.884682080924856,346,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2024,13.216969696969699,330,Bexley - Belvedere West,Urban Background,Outer
+BQ7,2025,14.271518987341773,316,Bexley - Belvedere West,Urban Background,Outer
+BT4,2016,75.25848487878788,330,Brent - Ikea,Roadside,Outer
+BT4,2017,72.23924050632911,316,Brent - Ikea,Roadside,Outer
+BT4,2018,71.0984662576687,326,Brent - Ikea,Roadside,Outer
+BT4,2019,63.23221285714286,357,Brent - Ikea,Roadside,Outer
+BT4,2020,48.62356495468278,331,Brent - Ikea,Roadside,Outer
+BT4,2021,46.36527777777778,360,Brent - Ikea,Roadside,Outer
+BT4,2022,43.14410958904109,365,Brent - Ikea,Roadside,Outer
+BT4,2023,38.88514851485149,303,Brent - Ikea,Roadside,Outer
+BT4,2024,30.914917127071824,362,Brent - Ikea,Roadside,Outer
+BT4,2025,33.979665738161565,359,Brent - Ikea,Roadside,Outer
+BT5,2017,45.30169497175142,354,Brent - Neasden Lane,Industrial,Inner
+BT5,2018,38.83016759776537,358,Brent - Neasden Lane,Industrial,Inner
+BT5,2019,37.77513812154696,362,Brent - Neasden Lane,Industrial,Inner
+BT5,2020,28.551366120218578,366,Brent - Neasden Lane,Industrial,Inner
+BT5,2021,29.966666666666665,360,Brent - Neasden Lane,Industrial,Inner
+BT5,2022,28.04931506849315,365,Brent - Neasden Lane,Industrial,Inner
+BT5,2023,24.912328767123288,365,Brent - Neasden Lane,Industrial,Inner
+BT5,2024,22.872404371584697,366,Brent - Neasden Lane,Industrial,Inner
+BT5,2025,20.807671232876714,365,Brent - Neasden Lane,Industrial,Inner
+BT6,2017,44.54164383561644,365,Brent - John Keble Primary School,Roadside,Inner
+BT6,2018,38.99917808219178,365,Brent - John Keble Primary School,Roadside,Inner
+BT6,2019,37.14112676056338,355,Brent - John Keble Primary School,Roadside,Inner
+BT6,2020,28.761538461538464,364,Brent - John Keble Primary School,Roadside,Inner
+BT6,2021,28.65631868131868,364,Brent - John Keble Primary School,Roadside,Inner
+BT6,2022,27.764835164835162,364,Brent - John Keble Primary School,Roadside,Inner
+BT6,2023,24.66986301369863,365,Brent - John Keble Primary School,Roadside,Inner
+BT6,2024,21.88870523415978,363,Brent - John Keble Primary School,Roadside,Inner
+BT6,2025,21.504383561643838,365,Brent - John Keble Primary School,Roadside,Inner
+BT8,2018,46.46514285714286,350,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2019,40.75013774104683,363,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2020,29.31366120218579,366,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2021,31.495616438356162,365,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2022,28.57972602739726,365,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2023,23.38295454545454,352,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2024,23.250273224043717,366,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BT8,2025,22.252328767123288,365,Brent - ARK Franklin Primary Academy,Roadside,Inner
+BX1,2016,24.604494382022473,356,Bexley - Slade Green,Suburban,Outer
+BX1,2017,24.578550724637683,345,Bexley - Slade Green,Suburban,Outer
+BX1,2018,22.877624309392267,362,Bexley - Slade Green,Suburban,Outer
+BX1,2019,22.458725761772854,361,Bexley - Slade Green,Suburban,Outer
+BX1,2020,18.801704545454545,352,Bexley - Slade Green,Suburban,Outer
+BX1,2021,18.958381502890173,346,Bexley - Slade Green,Suburban,Outer
+BX1,2022,17.707449856733522,349,Bexley - Slade Green,Suburban,Outer
+BX1,2023,15.730346820809247,346,Bexley - Slade Green,Suburban,Outer
+BX1,2024,14.144545454545455,330,Bexley - Slade Green,Suburban,Outer
+BX1,2025,16.433220338983052,295,Bexley - Slade Green,Suburban,Outer
+BX2,2016,28.864942528735632,348,Bexley - Belvedere,Suburban,Outer
+BX2,2017,28.217174515235456,361,Bexley - Belvedere,Suburban,Outer
+BX2,2018,28.16706586826347,334,Bexley - Belvedere,Suburban,Outer
+BX2,2019,23.17650793650794,315,Bexley - Belvedere,Suburban,Outer
+BX2,2020,18.514868804664726,343,Bexley - Belvedere,Suburban,Outer
+BX2,2021,15.720936639118456,363,Bexley - Belvedere,Suburban,Outer
+BX2,2022,16.006060606060604,363,Bexley - Belvedere,Suburban,Outer
+BX2,2023,15.458448753462603,361,Bexley - Belvedere,Suburban,Outer
+BX2,2024,14.894957983193278,357,Bexley - Belvedere,Suburban,Outer
+BX2,2025,15.552354570637117,361,Bexley - Belvedere,Suburban,Outer
+BY7,2020,21.22836676217765,349,Bromley - Harwood Avenue,Roadside,Outer
+BY7,2021,21.82231638418079,354,Bromley - Harwood Avenue,Roadside,Outer
+BY7,2022,20.217582417582417,364,Bromley - Harwood Avenue,Roadside,Outer
+BY7,2023,19.544152046783626,342,Bromley - Harwood Avenue,Roadside,Outer
+BY7,2024,20.20032154340836,311,Bromley - Harwood Avenue,Roadside,Outer
+BY7,2025,17.253954802259887,354,Bromley - Harwood Avenue,Roadside,Outer
+CD1,2016,65.93005464480875,366,Camden - Swiss Cottage,Kerbside,Inner
+CD1,2017,52.698502994011974,334,Camden - Swiss Cottage,Kerbside,Inner
+CD1,2018,53.6778735632184,348,Camden - Swiss Cottage,Kerbside,Inner
+CD1,2019,42.79390581717452,361,Camden - Swiss Cottage,Kerbside,Inner
+CD1,2020,32.7023598820059,339,Camden - Swiss Cottage,Kerbside,Inner
+CD1,2024,29.62486033519553,358,Camden - Swiss Cottage,Kerbside,Inner
+CD1,2025,27.543888888888887,360,Camden - Swiss Cottage,Kerbside,Inner
+CR5,2016,46.80890804597701,348,Croydon - Norbury,Kerbside,Outer
+CR5,2017,48.19287671232877,365,Croydon - Norbury,Kerbside,Outer
+CR5,2018,48.702739726027396,365,Croydon - Norbury,Kerbside,Outer
+CR5,2019,43.82550724637681,345,Croydon - Norbury,Kerbside,Outer
+CR5,2020,34.931955922865015,363,Croydon - Norbury,Kerbside,Outer
+CR5,2021,38.92314049586777,363,Croydon - Norbury,Kerbside,Outer
+CR5,2022,36.70575342465754,365,Croydon - Norbury,Kerbside,Outer
+CR5,2023,31.60554016620499,361,Croydon - Norbury,Kerbside,Outer
+CR5,2024,27.223823529411767,340,Croydon - Norbury,Kerbside,Outer
+CR5,2025,25.04101796407186,334,Croydon - Norbury,Kerbside,Outer
+CR7,2016,31.33979933110368,299,Croydon - Purley Way A23,Roadside,Outer
+CR7,2017,31.216758241758242,364,Croydon - Purley Way A23,Roadside,Outer
+CR7,2018,30.670136986301372,365,Croydon - Purley Way A23,Roadside,Outer
+CR7,2019,28.8732782369146,363,Croydon - Purley Way A23,Roadside,Outer
+CR7,2020,23.67664835164835,364,Croydon - Purley Way A23,Roadside,Outer
+CR7,2021,25.955922865013775,363,Croydon - Purley Way A23,Roadside,Outer
+CR7,2023,18.907420494699647,283,Croydon - Purley Way A23,Roadside,Outer
+CR7,2024,18.450292397660817,342,Croydon - Purley Way A23,Roadside,Outer
+CR9,2016,55.61371841155235,277,Croydon - Park Lane,Roadside,Outer
+CR9,2017,45.1013698630137,365,Croydon - Park Lane,Roadside,Outer
+CR9,2018,41.11232876712329,365,Croydon - Park Lane,Roadside,Outer
+CR9,2019,44.387387387387385,333,Croydon - Park Lane,Roadside,Outer
+EA6,2016,75.49971677053824,353,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2017,72.4545714857143,350,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2018,67.98506944444445,288,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2019,64.5382530120482,332,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2020,51.01939890710382,366,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2021,49.41397260273972,365,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2022,51.527197802197804,364,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2023,40.55895316804408,363,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA6,2024,36.45269121813031,353,Ealing - Hanger Lane Gyratory,Roadside,Inner
+EA8,2016,48.24719103932584,356,Ealing - Horn Lane,Industrial,Inner
+EA8,2017,44.930924855491334,346,Ealing - Horn Lane,Industrial,Inner
+EA8,2018,44.05474860335195,358,Ealing - Horn Lane,Industrial,Inner
+EA8,2019,41.88435754189944,358,Ealing - Horn Lane,Industrial,Inner
+EA8,2020,33.221971830985915,355,Ealing - Horn Lane,Industrial,Inner
+EA8,2021,31.962191780821918,365,Ealing - Horn Lane,Industrial,Inner
+EA8,2022,29.32849315068493,365,Ealing - Horn Lane,Industrial,Inner
+EA8,2023,28.447382920110194,363,Ealing - Horn Lane,Industrial,Inner
+EA8,2024,25.607738095238098,336,Ealing - Horn Lane,Industrial,Inner
+EA8,2025,23.826047904191615,334,Ealing - Horn Lane,Industrial,Inner
+EI1,2016,60.135093198757765,322,Ealing - Western Avenue,Roadside,Inner
+EI1,2017,51.10883392226148,283,Ealing - Western Avenue,Roadside,Inner
+EI1,2019,48.5586301369863,365,Ealing - Western Avenue,Roadside,Inner
+EI1,2020,35.24985915492958,355,Ealing - Western Avenue,Roadside,Inner
+EI1,2021,35.864383561643834,365,Ealing - Western Avenue,Roadside,Inner
+EI1,2022,35.185674931129476,363,Ealing - Western Avenue,Roadside,Inner
+EI1,2023,30.14733893557423,357,Ealing - Western Avenue,Roadside,Inner
+EI1,2024,28.34593837535014,357,Ealing - Western Avenue,Roadside,Inner
+EI1,2025,28.2782967032967,364,Ealing - Western Avenue,Roadside,Inner
+EN1,2016,27.48791208791209,364,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2017,26.573553719008267,363,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2018,25.506849315068493,365,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2019,22.40082644628099,363,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2020,18.09207650273224,366,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2021,18.48131868131868,364,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2022,18.789315068493153,365,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2023,16.59642857142857,364,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2024,14.751648351648353,364,Enfield - Bush Hill Park,Suburban,Outer
+EN1,2025,15.543287671232877,365,Enfield - Bush Hill Park,Suburban,Outer
+EN4,2016,43.33469945355191,366,Enfield - Derby Road,Roadside,Outer
+EN4,2017,38.446556473829204,363,Enfield - Derby Road,Roadside,Outer
+EN4,2018,34.77790055248619,362,Enfield - Derby Road,Roadside,Outer
+EN4,2019,37.52821917808219,365,Enfield - Derby Road,Roadside,Outer
+EN4,2020,27.832033426183845,359,Enfield - Derby Road,Roadside,Outer
+EN4,2021,24.505205479452055,365,Enfield - Derby Road,Roadside,Outer
+EN4,2022,26.135897435897437,351,Enfield - Derby Road,Roadside,Outer
+EN4,2023,26.515588235294114,340,Enfield - Derby Road,Roadside,Outer
+EN4,2024,23.15655737704918,366,Enfield - Derby Road,Roadside,Outer
+EN4,2025,23.48459302325581,344,Enfield - Derby Road,Roadside,Outer
+EN5,2016,46.81531786127167,346,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2017,44.904075235109715,319,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2018,43.773743016759774,358,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2019,40.795492957746475,355,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2020,29.51318681318681,364,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2021,29.66166666666667,360,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2022,28.20657534246575,365,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2023,24.686849315068496,365,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2024,23.503825136612022,366,Enfield - Bowes Primary School,Roadside,Inner
+EN5,2025,25.314529914529913,351,Enfield - Bowes Primary School,Roadside,Inner
+EN7,2016,24.92869318181818,352,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2017,23.03509749303621,359,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2018,23.38879551820728,357,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2019,22.641046831955926,363,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2020,18.208196721311474,366,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2021,17.910179640718564,334,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2022,17.684931506849313,365,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2023,15.403064066852368,359,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2024,14.107602339181287,342,Enfield - Prince of Wales School,Urban Background,Outer
+EN7,2025,15.697916666666666,336,Enfield - Prince of Wales School,Urban Background,Outer
+GB6,2016,44.902228412256264,359,Greenwich - Falconwood,Roadside,Outer
+GB6,2017,40.298022598870055,354,Greenwich - Falconwood,Roadside,Outer
+GB6,2018,38.470165745856356,362,Greenwich - Falconwood,Roadside,Outer
+GB6,2019,35.72246575342466,365,Greenwich - Falconwood,Roadside,Outer
+GB6,2020,26.804098360655736,366,Greenwich - Falconwood,Roadside,Outer
+GB6,2021,26.895224719101126,356,Greenwich - Falconwood,Roadside,Outer
+GB6,2022,21.763013698630136,365,Greenwich - Falconwood,Roadside,Outer
+GB6,2024,16.944303797468354,316,Greenwich - Falconwood,Roadside,Outer
+GB6,2025,19.64164383561644,365,Greenwich - Falconwood,Roadside,Outer
+GN0,2016,38.62021860655738,366,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2017,35.43972602739726,365,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2018,34.59698630136986,365,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2019,32.71129476584022,363,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2020,26.31346153846154,364,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2021,26.980821917808218,365,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2022,26.053424657534247,365,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2023,23.292957746478873,355,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2024,20.051685393258428,356,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN0,2025,22.008310249307478,361,Greenwich - A206 Burrage Grove,Roadside,Outer
+GN3,2016,35.86793002915452,343,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2017,34.16611111111111,360,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2018,33.366027397260275,365,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2019,33.57507082152974,353,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2020,29.66502732240437,366,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2021,25.195068493150686,365,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2022,24.878296703296705,364,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2023,23.09041095890411,365,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2024,20.718018018018018,333,Greenwich - Plumstead High Street,Roadside,Outer
+GN3,2025,22.28957746478873,355,Greenwich - Plumstead High Street,Roadside,Outer
+GN4,2016,46.49287671232877,365,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2017,41.1504132231405,363,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2018,40.07300275482093,363,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2019,37.21616438356164,365,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2020,26.458904109589042,292,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2021,30.645479452054797,365,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2022,26.705479452054796,365,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2023,24.475075075075075,333,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2024,20.563128491620112,358,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN4,2025,21.425205479452053,365,Greenwich - Fiveways Sidcup Rd A20,Roadside,Outer
+GN5,2018,42.497206703910614,358,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GN5,2019,41.134246575342466,365,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GN5,2020,33.887362637362635,364,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GN5,2021,32.88150289017341,346,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GN5,2022,31.936363636363637,330,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GN5,2024,28.60655737704918,366,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GN5,2025,26.47093023255814,344,Greenwich - Trafalgar Road (Hoskins St),Roadside,Inner
+GR4,2016,21.3051912568306,366,Greenwich - Eltham,Suburban,Outer
+GR4,2017,19.3427397260274,365,Greenwich - Eltham,Suburban,Outer
+GR4,2018,16.250824175824178,364,Greenwich - Eltham,Suburban,Outer
+GR4,2019,17.329608938547487,358,Greenwich - Eltham,Suburban,Outer
+GR4,2020,13.320738636363636,352,Greenwich - Eltham,Suburban,Outer
+GR4,2021,14.567267267267265,333,Greenwich - Eltham,Suburban,Outer
+GR7,2016,45.7163434903047,361,Greenwich - Blackheath,Roadside,Inner
+GR7,2017,38.114520547945204,365,Greenwich - Blackheath,Roadside,Inner
+GR7,2018,35.469315068493145,365,Greenwich - Blackheath,Roadside,Inner
+GR7,2019,38.43506849315068,365,Greenwich - Blackheath,Roadside,Inner
+GR7,2020,29.003478260869567,345,Greenwich - Blackheath,Roadside,Inner
+GR7,2021,29.528767123287672,365,Greenwich - Blackheath,Roadside,Inner
+GR7,2022,27.24431486880466,343,Greenwich - Blackheath,Roadside,Inner
+GR7,2023,27.595750708215295,353,Greenwich - Blackheath,Roadside,Inner
+GR7,2024,26.06931506849315,365,Greenwich - Blackheath,Roadside,Inner
+GR7,2025,26.513636363636362,352,Greenwich - Blackheath,Roadside,Inner
+GR8,2016,64.06760563380281,355,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2017,65.30149253731344,335,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2018,56.74498567335244,349,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2019,52.28021978021978,364,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2020,43.21388888888889,360,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2021,40.271232876712325,365,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2022,40.00561797752809,356,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2024,33.65269461077844,334,Greenwich - Woolwich Flyover,Roadside,Inner
+GR8,2025,27.724340175953078,341,Greenwich - Woolwich Flyover,Roadside,Inner
+GR9,2016,41.72074927953891,347,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2017,38.668926553672314,354,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2018,38.18215297450425,353,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2019,33.77492957746479,355,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2020,25.427049180327867,366,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2021,26.229737609329444,343,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2023,21.195890410958903,365,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2024,18.60631868131868,364,Greenwich - Westhorne Avenue,Roadside,Inner
+GR9,2025,19.281065088757398,338,Greenwich - Westhorne Avenue,Roadside,Inner
+HG1,2016,39.65983603825136,366,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2017,37.174246575342465,365,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2018,36.06739726027397,365,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2019,34.42023121387283,346,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2020,33.17465181058496,359,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2021,31.925501432664756,349,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2022,29.999127906976746,344,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2023,26.02890365448505,301,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2024,23.555801104972378,362,Haringey - Haringey Town Hall,Roadside,Inner
+HG1,2025,25.71443661971831,284,Haringey - Haringey Town Hall,Roadside,Inner
+HG4,2016,25.81416666666667,360,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2017,24.376712328767123,365,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2018,22.529041095890413,365,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2019,21.896408839779006,362,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2020,16.22,365,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2021,17.67568389057751,329,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2022,20.92972222222222,360,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2023,15.362028985507246,345,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2024,13.367857142857144,336,Haringey  - Priory Park South,Urban Background,Inner
+HG4,2025,13.182967032967033,364,Haringey  - Priory Park South,Urban Background,Inner
+HI0,2016,51.803333333333335,360,Hillingdon - Keats Way,Suburban,Outer
+HI0,2017,53.28393351800554,361,Hillingdon - Keats Way,Suburban,Outer
+HI0,2018,46.4117994100295,339,Hillingdon - Keats Way,Suburban,Outer
+HI0,2019,44.57987987987988,333,Hillingdon - Keats Way,Suburban,Outer
+HI0,2020,28.135359116022098,362,Hillingdon - Keats Way,Suburban,Outer
+HI0,2021,25.000275482093667,363,Hillingdon - Keats Way,Suburban,Outer
+HI0,2022,26.624657534246577,365,Hillingdon - Keats Way,Suburban,Outer
+HK6,2016,56.72322404371585,366,Hackney - Old Street,Roadside,Inner
+HK6,2017,57.307202216066486,361,Hackney - Old Street,Roadside,Inner
+HK6,2018,50.17486187845304,362,Hackney - Old Street,Roadside,Inner
+HK6,2019,47.05041551246538,361,Hackney - Old Street,Roadside,Inner
+HK6,2020,36.872957746478875,355,Hackney - Old Street,Roadside,Inner
+HK6,2021,33.30438356164384,365,Hackney - Old Street,Roadside,Inner
+HK6,2022,31.11812865497076,342,Hackney - Old Street,Roadside,Inner
+HV1,2016,34.2941504178273,359,Havering - Rainham,Roadside,Outer
+HV1,2017,34.27178082191781,365,Havering - Rainham,Roadside,Outer
+HV1,2018,29.789315068493153,365,Havering - Rainham,Roadside,Outer
+HV1,2019,29.259726027397257,365,Havering - Rainham,Roadside,Outer
+HV1,2020,22.54808743169399,366,Havering - Rainham,Roadside,Outer
+HV1,2021,22.550138504155125,361,Havering - Rainham,Roadside,Outer
+HV1,2022,22.8792243767313,361,Havering - Rainham,Roadside,Outer
+HV1,2023,20.46145251396648,358,Havering - Rainham,Roadside,Outer
+HV1,2024,18.970218579234974,366,Havering - Rainham,Roadside,Outer
+HV1,2025,19.981369863013697,365,Havering - Rainham,Roadside,Outer
+HV3,2016,44.54469273743017,358,Havering - Romford,Roadside,Outer
+HV3,2017,40.03934426229508,305,Havering - Romford,Roadside,Outer
+HV3,2018,38.4671052631579,304,Havering - Romford,Roadside,Outer
+HV3,2019,38.05509641873278,363,Havering - Romford,Roadside,Outer
+HV3,2020,29.30640668523677,359,Havering - Romford,Roadside,Outer
+HV3,2021,28.094972067039105,358,Havering - Romford,Roadside,Outer
+HV3,2022,30.35,360,Havering - Romford,Roadside,Outer
+HV3,2023,26.451790633608816,363,Havering - Romford,Roadside,Outer
+HV3,2024,22.071428571428573,364,Havering - Romford,Roadside,Outer
+HV3,2025,23.336805555555557,288,Havering - Romford,Roadside,Outer
+IS2,2016,59.63888891812866,342,Islington - Holloway Road,Roadside,Inner
+IS2,2017,49.084384384384386,333,Islington - Holloway Road,Roadside,Inner
+IS2,2018,47.0345205479452,365,Islington - Holloway Road,Roadside,Inner
+IS2,2019,39.76117318435754,358,Islington - Holloway Road,Roadside,Inner
+IS2,2020,30.843697478991597,357,Islington - Holloway Road,Roadside,Inner
+IS2,2021,28.881643835616437,365,Islington - Holloway Road,Roadside,Inner
+IS2,2022,28.023835616438358,365,Islington - Holloway Road,Roadside,Inner
+IS2,2023,24.629194630872483,298,Islington - Holloway Road,Roadside,Inner
+IS2,2024,23.445628415300547,366,Islington - Holloway Road,Roadside,Inner
+IS2,2025,24.47823691460055,363,Islington - Holloway Road,Roadside,Inner
+IS6,2016,33.004683195592285,363,Islington - Arsenal,Urban Background,Inner
+IS6,2017,31.00058139534884,344,Islington - Arsenal,Urban Background,Inner
+IS6,2018,26.698611111111113,360,Islington - Arsenal,Urban Background,Inner
+IS6,2019,24.853581661891116,349,Islington - Arsenal,Urban Background,Inner
+IS6,2020,19.74373259052925,359,Islington - Arsenal,Urban Background,Inner
+IS6,2021,19.709554140127388,314,Islington - Arsenal,Urban Background,Inner
+IS6,2022,20.067123287671233,365,Islington - Arsenal,Urban Background,Inner
+IS6,2023,16.517597765363128,358,Islington - Arsenal,Urban Background,Inner
+IS6,2024,14.961369863013697,365,Islington - Arsenal,Urban Background,Inner
+IS6,2025,15.878962536023055,347,Islington - Arsenal,Urban Background,Inner
+KC1,2016,34.71022099447514,362,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2017,32.70082191780822,365,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2018,29.03756906077348,362,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2019,27.34127423822715,361,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2020,20.54931506849315,365,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2021,19.50718232044199,362,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2022,15.495483870967742,310,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2023,15.886592178770949,358,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2024,14.451657458563536,362,Kensington and Chelsea - North Ken,Urban Background,Inner
+KC1,2025,15.272651933701656,362,Kensington and Chelsea - North Ken,Urban Background,Inner
+LB4,2016,117.74414426426426,333,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2017,95.54915741573033,356,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2019,74.76993010489511,286,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2020,60.46732954545455,352,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2021,62.50849317808219,365,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2022,64.89138886111111,360,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2023,58.30602745205479,365,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2024,48.03784530386741,362,Lambeth - Brixton Road,Kerbside,Inner
+LB4,2025,47.71619318181818,352,Lambeth - Brixton Road,Kerbside,Inner
+LB5,2016,68.27337107648725,353,Lambeth - Bondway Interchange,Industrial,Inner
+LB5,2017,65.44897256849315,292,Lambeth - Bondway Interchange,Industrial,Inner
+LB5,2018,53.855124653739615,361,Lambeth - Bondway Interchange,Industrial,Inner
+LB5,2019,47.544657534246575,365,Lambeth - Bondway Interchange,Industrial,Inner
+LB5,2020,36.39019607843137,357,Lambeth - Bondway Interchange,Industrial,Inner
+LB5,2021,35.344797687861266,346,Lambeth - Bondway Interchange,Industrial,Inner
+LB5,2022,28.83801652892562,363,Lambeth - Bondway Interchange,Industrial,Inner
+LB6,2017,29.611764705882354,306,Lambeth - Streatham Green,Urban Background,Outer
+LB6,2018,33.66260387811634,361,Lambeth - Streatham Green,Urban Background,Outer
+LB6,2019,32.09558011049724,362,Lambeth - Streatham Green,Urban Background,Outer
+LB6,2020,25.78879781420765,366,Lambeth - Streatham Green,Urban Background,Outer
+LB6,2022,23.32742382271468,361,Lambeth - Streatham Green,Urban Background,Outer
+LB6,2024,17.21967213114754,366,Lambeth - Streatham Green,Urban Background,Outer
+LB6,2025,16.99457142857143,350,Lambeth - Streatham Green,Urban Background,Outer
+LH0,2016,34.49969604863222,329,Hillingdon - Harlington,Urban Background,Outer
+LH0,2017,31.488461538461536,364,Hillingdon - Harlington,Urban Background,Outer
+LH0,2018,30.440058479532162,342,Hillingdon - Harlington,Urban Background,Outer
+LH0,2019,30.741551246537398,361,Hillingdon - Harlington,Urban Background,Outer
+LH0,2020,20.077932960893854,358,Hillingdon - Harlington,Urban Background,Outer
+LH0,2021,20.188088642659277,361,Hillingdon - Harlington,Urban Background,Outer
+LW2,2016,45.99030470914128,361,Lewisham - New Cross,Roadside,Inner
+LW2,2017,48.57610062893082,318,Lewisham - New Cross,Roadside,Inner
+LW2,2018,42.10057142857143,350,Lewisham - New Cross,Roadside,Inner
+LW2,2019,38.028901734104046,346,Lewisham - New Cross,Roadside,Inner
+LW2,2020,28.955555555555556,360,Lewisham - New Cross,Roadside,Inner
+LW2,2022,27.211307420494702,283,Lewisham - New Cross,Roadside,Inner
+LW2,2023,26.3268156424581,358,Lewisham - New Cross,Roadside,Inner
+LW2,2024,25.454179566563468,323,Lewisham - New Cross,Roadside,Inner
+LW4,2017,53.94,365,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2018,46.40552486187845,362,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2019,42.80274725274725,364,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2020,35.50168067226891,357,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2021,35.419283746556474,363,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2022,38.426536312849166,358,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2023,42.46774193548387,341,Lewisham - Loampit Vale,Roadside,Inner
+LW4,2024,46.20306406685237,359,Lewisham - Loampit Vale,Roadside,Inner
+ME9,2018,47.53205479452055,365,Merton - Morden Civic Centre 2,Roadside,Outer
+ME9,2019,51.21331444759207,353,Merton - Morden Civic Centre 2,Roadside,Outer
+ME9,2023,31.042222222222225,360,Merton - Morden Civic Centre 2,Roadside,Outer
+ME9,2024,21.332782369146006,363,Merton - Morden Civic Centre 2,Roadside,Outer
+ME9,2025,21.66160220994475,362,Merton - Morden Civic Centre 2,Roadside,Outer
+MY1,2016,89.04416675,360,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2017,83.68815424242425,363,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2018,84.6629526183844,359,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2019,62.49707602339181,342,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2020,43.58130311614731,353,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2021,42.94213649851632,337,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2022,42.20858725761773,361,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2023,41.66994219653179,346,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2024,32.5916149068323,322,Westminster - Marylebone Road,Kerbside,Inner
+MY1,2025,30.399305555555557,288,Westminster - Marylebone Road,Kerbside,Inner
+RI1,2016,36.28511235955056,356,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2017,31.05124653739612,361,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2018,30.988888888888887,360,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2019,27.0375,360,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2020,20.148360655737704,366,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2021,21.16994382022472,356,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2022,23.422758620689656,290,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2023,15.643098591549297,355,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2024,19.134699453551914,366,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI1,2025,18.35632183908046,348,Richmond Upon Thames - Castelnau,Roadside,Inner
+RI2,2016,25.48096590909091,352,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2017,21.214794520547944,365,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2018,20.440960451977404,354,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2019,21.138328530259365,347,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2020,15.046179401993355,301,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2021,13.886644951140065,307,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2024,12.241157556270096,311,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+RI2,2025,12.676519337016574,362,Richmond Upon Thames - Barnes Wetlands,Suburban,Inner
+SK5,2016,53.07663230240549,291,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2017,42.4909604519774,354,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2018,40.61960784313725,306,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2019,38.18338028169014,355,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2021,28.54027397260274,365,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2022,26.200597014925375,335,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2023,24.15266106442577,357,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2024,20.6207756232687,361,Southwark - A2 Old Kent Road,Roadside,Inner
+SK5,2025,22.032577903682718,353,Southwark - A2 Old Kent Road,Roadside,Inner
+SK6,2016,38.71554878048781,328,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2017,34.15113636363637,352,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2018,32.056666666666665,360,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2019,30.416897506925206,361,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2020,21.139622641509433,318,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2021,22.702416918429,331,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2022,21.901977401129944,354,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2023,19.909395973154364,298,Southwark - Elephant and Castle,Urban Background,Central
+SK6,2024,15.616804407713497,363,Southwark - Elephant and Castle,Urban Background,Central
+TH2,2016,51.60467289719626,321,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2017,48.482596685082875,362,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2018,46.916332378223494,349,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2019,35.20192307692308,364,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2020,25.39917808219178,365,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2021,30.139058171745155,361,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2022,22.293696275071632,349,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2023,22.16078431372549,357,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2024,20.2058495821727,359,Tower Hamlets - Mile End Road,Roadside,Inner
+TH2,2025,20.38062678062678,351,Tower Hamlets - Mile End Road,Roadside,Inner
+TH4,2016,58.928037383177575,321,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2017,56.06267806267806,351,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2018,50.67562326869807,361,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2019,47.39944444444444,360,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2020,38.646961325966856,362,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2021,37.44293628808864,361,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2023,30.475616438356166,365,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2024,30.303825136612023,366,Tower Hamlets - Blackwall,Roadside,Inner
+TH4,2025,27.887878787878787,363,Tower Hamlets - Blackwall,Roadside,Inner
+TH5,2025,16.354570637119114,361,Tower Hamlets - Victoria Park,Urban Background,Inner
+TH6,2016,25.320060790273555,329,Tower Hamlets - Millwall Park,Urban Background,Inner
+TH6,2025,14.979207920792078,303,Tower Hamlets - Millwall Park,Urban Background,Inner
+WA7,2016,124.64932875838925,298,Wandsworth - Putney High Street,Kerbside,Inner
+WA7,2017,76.37906129963899,277,Wandsworth - Putney High Street,Kerbside,Inner
+WA7,2018,67.46085626911315,327,Wandsworth - Putney High Street,Kerbside,Inner
+WA7,2019,69.13633633633634,333,Wandsworth - Putney High Street,Kerbside,Inner
+WA7,2020,58.505367231638424,354,Wandsworth - Putney High Street,Kerbside,Inner
+WA7,2021,61.718128654970755,342,Wandsworth - Putney High Street,Kerbside,Inner
+WA7,2025,35.42794520547945,365,Wandsworth - Putney High Street,Kerbside,Inner
+WA9,2016,44.499371100628935,318,Wandsworth - Putney,Urban Background,Inner
+WA9,2017,30.893031393728226,287,Wandsworth - Putney,Urban Background,Inner
+WA9,2018,34.745,320,Wandsworth - Putney,Urban Background,Inner
+WA9,2019,35.31522988505748,348,Wandsworth - Putney,Urban Background,Inner
+WA9,2020,25.72507288629738,343,Wandsworth - Putney,Urban Background,Inner
+WA9,2021,26.65800604229607,331,Wandsworth - Putney,Urban Background,Inner
+WA9,2024,14.784789644012944,309,Wandsworth - Putney,Urban Background,Inner
+WA9,2025,17.89281767955801,362,Wandsworth - Putney,Urban Background,Inner
+WAA,2016,40.121875,320,Wandsworth - Battersea,Roadside,Inner
+WAA,2017,33.106529209621996,291,Wandsworth - Battersea,Roadside,Inner
+WAA,2019,31.45565749235474,327,Wandsworth - Battersea,Roadside,Inner
+WAA,2020,26.92022792022792,351,Wandsworth - Battersea,Roadside,Inner
+WAA,2021,27.94478527607362,326,Wandsworth - Battersea,Roadside,Inner
+WAA,2023,23.719723183391004,289,Wandsworth - Battersea,Roadside,Inner
+WAA,2025,22.701030927835053,291,Wandsworth - Battersea,Roadside,Inner
+WAB,2016,59.6417445482866,321,Wandsworth - Tooting High Street,Roadside,Outer
+WAB,2017,54.26860841423948,309,Wandsworth - Tooting High Street,Roadside,Outer
+WAB,2018,53.52147239263804,326,Wandsworth - Tooting High Street,Roadside,Outer
+WAB,2019,49.9125,320,Wandsworth - Tooting High Street,Roadside,Outer
+WAB,2024,30.979710144927537,345,Wandsworth - Tooting High Street,Roadside,Outer
+WAB,2025,29.13939393939394,330,Wandsworth - Tooting High Street,Roadside,Outer
+WAC,2017,43.1497005988024,334,Lavender Hill,Roadside,Inner
+WAC,2018,41.57309941520468,342,Lavender Hill,Roadside,Inner
+WAC,2020,31.240793201133144,353,Lavender Hill,Roadside,Inner
+WAC,2021,35.49707602339181,342,Lavender Hill,Roadside,Inner
+WAC,2025,21.674157303370787,356,Lavender Hill,Roadside,Inner
+WM0,2017,35.72937293729373,303,Westminster - Horseferry Road,Urban Background,Central
+WM0,2018,31.306232294617566,353,Westminster - Horseferry Road,Urban Background,Central
+WM0,2019,33.98736462093863,277,Westminster - Horseferry Road,Urban Background,Central
+WM0,2020,25.708791208791208,364,Westminster - Horseferry Road,Urban Background,Central
+WM0,2021,24.26837606837607,351,Westminster - Horseferry Road,Urban Background,Central
+WM0,2022,23.577358490566038,318,Westminster - Horseferry Road,Urban Background,Central
+WM5,2018,39.13518005540166,361,Westminster - Covent Garden,Urban Background,Central
+WM5,2019,39.39741100323624,309,Westminster - Covent Garden,Urban Background,Central
+WM5,2020,24.077712609970675,341,Westminster - Covent Garden,Urban Background,Central
+WM5,2021,23.69585635359116,362,Westminster - Covent Garden,Urban Background,Central
+WM5,2022,23.520221606648196,361,Westminster - Covent Garden,Urban Background,Central
+WM5,2023,21.5141065830721,319,Westminster - Covent Garden,Urban Background,Central
+WM5,2025,21.499444444444446,360,Westminster - Covent Garden,Urban Background,Central
+WM6,2016,87.083871085044,341,Westminster - Oxford Street,Kerbside,Central
+WM6,2017,72.01452513966481,358,Westminster - Oxford Street,Kerbside,Central
+WM6,2018,63.094637223974765,317,Westminster - Oxford Street,Kerbside,Central
+WM6,2019,54.60285714285714,350,Westminster - Oxford Street,Kerbside,Central
+WM6,2020,34.37653631284916,358,Westminster - Oxford Street,Kerbside,Central
+WM6,2021,33.632326283987915,331,Westminster - Oxford Street,Kerbside,Central
+WM6,2022,37.28712328767123,365,Westminster - Oxford Street,Kerbside,Central
+WM6,2023,32.31868131868132,364,Westminster - Oxford Street,Kerbside,Central
+WM6,2024,29.466666666666665,366,Westminster - Oxford Street,Kerbside,Central
+WM6,2025,27.797922848664687,337,Westminster - Oxford Street,Kerbside,Central

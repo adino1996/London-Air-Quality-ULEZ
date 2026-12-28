@@ -1,0 +1,65 @@
+site_code,site_name,borough,site_type,latitude,longitude,no2_start,no2_end,zone,good_years
+BG1,Barking and Dagenham - Rush Green,Barking and Dagenham,Suburban,51.563752,0.177891,2008-01-01,,Outer,6
+BG2,Barking and Dagenham - Scrattons Farm,Barking and Dagenham,Suburban,51.529389,0.132857,2007-11-21,,Outer,9
+BX2,Bexley - Belvedere,Bexley,Suburban,51.4906102082147,0.158914493927518,2002-01-17,,Outer,10
+BQ7,Bexley - Belvedere West,Bexley,Urban Background,51.4946486813055,0.137279111232178,2010-08-24,,Outer,10
+BX1,Bexley - Slade Green,Bexley,Suburban,51.4659832746662,0.184877126994369,2010-01-20,,Outer,10
+BT8,Brent - ARK Franklin Primary Academy,Brent,Roadside,51.5324054617809,-0.217718908639377,2017-03-30,,Inner,8
+BT4,Brent - Ikea,Brent,Roadside,51.552476,-0.258089,2004-09-17,,Outer,10
+BT6,Brent - John Keble Primary School,Brent,Roadside,51.537799,-0.247793,2006-11-15,,Inner,9
+BT5,Brent - Neasden Lane,Brent,Industrial,51.552656,-0.248774,2004-03-01,,Inner,9
+BY7,Bromley - Harwood Avenue,Bromley,Roadside,51.405546,0.018882,2001-10-10,2026-01-05,Outer,6
+BL0,Camden - Bloomsbury,Camden,Urban Background,51.522287,-0.125848,2007-12-01,,Central,8
+CD1,Camden - Swiss Cottage,Camden,Kerbside,51.544219,-0.175284,2001-12-10,,Inner,7
+CR5,Croydon - Norbury,Croydon,Kerbside,51.411349,-0.12311,2008-01-01,,Outer,10
+CR9,Croydon - Park Lane,Croydon,Roadside,51.3739530635378,-0.0967638468323854,2016-03-07,,Outer,4
+CR7,Croydon - Purley Way A23,Croydon,Roadside,51.3622305655403,-0.117604507351392,2012-01-19,,Outer,8
+EA6,Ealing - Hanger Lane Gyratory,Ealing,Roadside,51.53085,-0.292488,2009-04-14,2026-01-05,Inner,9
+EA8,Ealing - Horn Lane,Ealing,Industrial,51.518948,-0.265617,2009-12-30,2026-01-05,Inner,10
+EI1,Ealing - Western Avenue,Ealing,Roadside,51.5236078191481,-0.265502631799754,2010-03-19,2026-01-05,Inner,9
+EN5,Enfield - Bowes Primary School,Enfield,Roadside,51.613865,-0.125338,2008-02-07,,Inner,10
+EN1,Enfield - Bush Hill Park,Enfield,Suburban,51.6450367266602,-0.0661800662229116,2008-01-01,,Outer,10
+EN4,Enfield - Derby Road,Enfield,Roadside,51.614864007,-0.0507658363689,2008-01-01,,Outer,10
+EN7,Enfield - Prince of Wales School,Enfield,Urban Background,51.66864334727,-0.02200720557,2012-07-06,,Outer,10
+GN0,Greenwich - A206 Burrage Grove,Greenwich,Roadside,51.490532,0.074003,2008-01-01,,Outer,10
+GR7,Greenwich - Blackheath,Greenwich,Roadside,51.472504,-0.012381,2002-03-01,,Inner,10
+GR4,Greenwich - Eltham,Greenwich,Suburban,51.45258,0.070766,2001-11-20,,Outer,6
+GB6,Greenwich - Falconwood,Bexley,Roadside,51.4563,0.085606,2008-01-01,,Outer,9
+GN4,Greenwich - Fiveways Sidcup Rd A20,Greenwich,Roadside,51.4346627060562,0.0642224671704697,2011-01-24,,Outer,10
+GN3,Greenwich - Plumstead High Street,Greenwich,Roadside,51.486957,0.095111,2008-01-01,,Outer,10
+GN5,Greenwich - Trafalgar Road (Hoskins St),Greenwich,Roadside,51.4839072533485,0.000407396935849736,2017-12-04,,Inner,7
+GR9,Greenwich - Westhorne Avenue,Greenwich,Roadside,51.456357,0.040725,2008-01-01,,Inner,9
+GR8,Greenwich - Woolwich Flyover,Greenwich,Roadside,51.486884,0.017901,2002-12-07,,Inner,9
+HK6,Hackney - Old Street,Hackney,Roadside,51.526454,-0.08491,2000-06-01,,Inner,7
+HG4,Haringey  - Priory Park South,Haringey,Urban Background,51.5839769007709,-0.125400278484885,2012-10-25,,Inner,10
+HG1,Haringey - Haringey Town Hall,Haringey,Roadside,51.599302,-0.068218,2001-11-26,,Inner,10
+HV1,Havering - Rainham,Havering,Roadside,51.520787459334,0.205460705694044,1995-12-01,,Outer,10
+HV3,Havering - Romford,Havering,Roadside,51.572976,0.179079,2008-01-01,,Outer,10
+LH0,Hillingdon - Harlington,Hillingdon,Urban Background,51.48878,-0.441627,2004-01-01,,Outer,6
+HI0,Hillingdon - Keats Way,Hillingdon,Suburban,51.496309,-0.460826,2007-12-01,,Outer,7
+IS6,Islington - Arsenal,Islington,Urban Background,51.557895,-0.106989,2003-03-05,2026-04-01,Inner,10
+IS2,Islington - Holloway Road,Islington,Roadside,51.555378,-0.116146,2000-07-01,2026-04-01,Inner,10
+KC1,Kensington and Chelsea - North Ken,Kensington and Chelsea,Urban Background,51.5210467476039,-0.213492139585065,2001-11-28,,Inner,10
+LB5,Lambeth - Bondway Interchange,Lambeth,Industrial,51.4854867739729,-0.124545234819213,2013-11-25,,Inner,7
+LB4,Lambeth - Brixton Road,Lambeth,Kerbside,51.464113541162,-0.11458102695123,2003-12-20,,Inner,9
+LB6,Lambeth - Streatham Green,Lambeth,Urban Background,51.4282131429499,-0.13186863879576,2009-08-17,,Outer,7
+WAC,Lavender Hill,Wandsworth,Roadside,51.4636903568111,-0.166713485994806,2016-04-12,,Inner,5
+LW4,Lewisham - Loampit Vale,Lewisham,Roadside,51.4646910611736,-0.0160682432041527,2012-08-23,2025-04-01,Inner,8
+LW2,Lewisham - New Cross,Lewisham,Roadside,51.474954,-0.039641,2002-04-01,2025-04-01,Inner,8
+ME9,Merton - Morden Civic Centre 2,Merton,Roadside,51.40162,-0.19589212,2017-02-28,,Outer,5
+RI2,Richmond Upon Thames - Barnes Wetlands,Richmond,Suburban,51.476168,-0.230427,2008-01-01,,Inner,8
+RI1,Richmond Upon Thames - Castelnau,Richmond,Roadside,51.480189,-0.237335,2008-01-01,,Inner,10
+SK5,Southwark - A2 Old Kent Road,Southwark,Roadside,51.4804994936467,-0.0595528932573422,2010-11-24,,Inner,9
+SK6,Southwark - Elephant and Castle,Southwark,Urban Background,51.4931557048667,-0.101527038274853,2002-02-24,2025-03-31,Central,9
+TH4,Tower Hamlets - Blackwall,Tower Hamlets,Roadside,51.5150461674013,-0.00841849265642741,2006-09-10,,Inner,9
+TH2,Tower Hamlets - Mile End Road,Tower Hamlets,Roadside,51.5225462561171,-0.0420823040635312,2001-11-08,,Inner,10
+TH6,Tower Hamlets - Millwall Park,Tower Hamlets,Urban Background,51.4891342634,-0.0129769309432,2006-03-15,,Inner,2
+TH5,Tower Hamlets - Victoria Park,Tower Hamlets,Urban Background,51.5399327394691,-0.0331740581778178,2012-07-25,,Inner,1
+WAA,Wandsworth - Battersea,Wandsworth,Roadside,51.4794395281222,-0.141786953606306,2012-06-19,,Inner,7
+WA9,Wandsworth - Putney,Wandsworth,Urban Background,51.4650325059122,-0.215824580947572,2011-01-04,,Inner,8
+WA7,Wandsworth - Putney High Street,Wandsworth,Kerbside,51.463429,-0.215871,2009-07-09,,Inner,7
+WAB,Wandsworth - Tooting High Street,Wandsworth,Roadside,51.429331,-0.166524,2002-06-10,,Outer,6
+WM5,Westminster - Covent Garden,Westminster,Urban Background,51.5119769825798,-0.12162720332856,2009-06-20,2026-04-01,Central,7
+WM0,Westminster - Horseferry Road,Westminster,Urban Background,51.494681,-0.131938,2001-07-17,,Central,6
+MY1,Westminster - Marylebone Road,Westminster,Kerbside,51.52254,-0.15459,1997-05-01,,Inner,10
+WM6,Westminster - Oxford Street,Westminster,Kerbside,51.5139287404213,-0.152792701881935,2016-01-12,2026-04-01,Central,10
